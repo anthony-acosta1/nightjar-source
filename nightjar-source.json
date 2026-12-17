@@ -1,0 +1,37 @@
+{
+  "name": "Nightjar",
+  "identifier": "io.github.ramazankara.nightjar.source",
+  "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
+  "website": "https://github.com/RamazanKara/nightjar",
+  "apps": [
+    {
+      "name": "Nightjar",
+      "bundleIdentifier": "io.github.ramazankara.nightjar.ios",
+      "developerName": "RamazanKara",
+      "subtitle": "Stream games from your PC",
+      "localizedDescription": "Low-latency client for streaming games from your PC. Works with Rubylight, Sunshine, Apollo and Vibepollo hosts.",
+      "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
+      "versions": [
+        {
+          "version": "7.9.5",
+          "buildVersion": "7.9.5",
+          "date": "2026-12-17T02:58:39Z",
+          "localizedDescription": "Frame pacing and network recovery fixes, iPhone Duo support, and Display phase lock moved next to V-Sync.",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.5/nightjar-ios-7.9.5-arm64.ipa",
+          "size": 19149874,
+          "sha256": "061ecfcdef3f99b99abcb5326986c641b7b2e441eb22461092ec9b4e7c1c3663",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan QR pairing and guest invite codes from your Rubylight host.",
+          "NSLocalNetworkUsageDescription": "Discover and stream from the gaming PCs you pair with Nightjar.",
+          "NSMicrophoneUsageDescription": "Send microphone audio to your paired PC when you enable microphone forwarding."
+        }
+      }
+    }
+  ],
+  "news": []
+}
