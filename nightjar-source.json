@@ -21,6 +21,46 @@
           "size": 19149874,
           "sha256": "061ecfcdef3f99b99abcb5326986c641b7b2e441eb22461092ec9b4e7c1c3663",
           "minOSVersion": "16.0"
+        },
+        {
+          "version": "7.9.4",
+          "buildVersion": "7.9.4",
+          "date": "2026-12-16T07:29:54Z",
+          "localizedDescription": "**Another big end-to-end latency and smoothness leap across Android, Linux, Windows, and Apple\u2014paired with Rubylight 7.9.4 on the host.** Nightjar 7.9.4 slashes glass-to-glass latency with stale-frame skipping and opt-in Vulkan front-buffer rendering on Android, fixes Android 16+ ARR fixed-refresh pacing, promotes Vulkan to the Linux desktop default with native Vulkan Video AV1 and a 250 Hz controller mouse, tracks live Apple ProMotion refresh rates, trims Windows/Apple per-frame decode overhead, and ships per-display 3D LUT (`.cube`) color calibration across Android and Desktop.\n\n## What's new\n\n- **Android Lowest latency & opt-in Vulkan front buffer.** Lowest latency now skips stale decoded pictures before handoff on both direct MediaCodec and Vulkan paths, prepares SDR swapchains during startup, and parks unneeded display callbacks when drawing on arrival. On supported devices, the optional **Vulkan front buffer** skips the presentation queue for MediaCodec and PyroWave for the lowest possible glass-to-glass latency (may tear).\n- **Android 16+ ARR fixed-refresh pacing.** Adaptive-refresh (ARR) displays on Android 16+ now run host phase lock and Fractional V-Sync when VRR is off and Nightjar pins a fixed refresh mode, while keeping adaptive timing when VRR is on.\n- **Linux desktop Vulkan default, native Vulkan Video AV1 & restored VRR tearing control.** Auto renderer on Linux desktop now defaults to **Vulkan** when verified Vulkan video/import support is available, sampling ",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.4/nightjar-ios-7.9.4-arm64.ipa",
+          "size": 18999658,
+          "sha256": "263d395ba35587901c311738d004bf46918fb1f6e1f82d93fc516fe2b23f5edd",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "7.9.3",
+          "buildVersion": "7.9.3",
+          "date": "2026-12-15T17:00:48Z",
+          "localizedDescription": "**[Android APK](https://github.com/RamazanKara/nightjar/releases/download/v7.9.3/nightjar-7.9.3.apk)** \u00b7 **[Windows x64](https://github.com/RamazanKara/nightjar/releases/download/v7.9.3/nightjar-desktop-7.9.3-windows-x86_64-setup.exe)** \u00b7 **[Linux & Bazzite Flatpak](https://github.com/RamazanKara/nightjar/releases/download/v7.9.3/nightjar-desktop-7.9.3-x86_64.flatpak)** \u00b7 *macOS Universal `.dmg` building \u2014 will be attached shortly*\n\nOn Bazzite or SteamOS, [add the signed Flatpak repository](https://github.com/RamazanKara/nightjar/releases/download/v7.9.3/nightjar.flatpakref) to get future releases through your software center.\n\n**A major client streaming performance upgrade\u2014up to 2.2x faster x86-64 SIMD FEC recovery, 17% faster PyroWave CPU decode, borrowed PyroWave chunk batches, and a leaner high-refresh Android pipeline\u2014paired with macOS system-key forwarding, SteamOS Decky launch fixes, GameSir G7 Pro rumble, and IPv4 Internet Play fixes.**\n\n## What's new\n\n- **Up to 2.2x faster x86-64 SIMD FEC recovery & lower-copy video handoff.** Runtime AVX-512 and AVX2+GFNI SIMD FEC cuts packet-loss recovery time by up to 55% in x86-64 release benchmarks (`12.0 \u2192 5.4 \u00b5s` at 100/5 shards, **2.22x faster**; `43.2 \u2192 22.3 \u00b5s` at 100/20 shards, **1.94x faster**; ARM64 keeps its NEON path), paired with borrowed zero-copy PyroWave chunk batches on Android (falling back to scratch copies for carry-over/noncontiguous chunks) and batched frame-queue delivery.\n- **17% faster PyroWave decode & lo",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.3/nightjar-ios-7.9.3-arm64.ipa",
+          "size": 18879766,
+          "sha256": "fa5fa5f0a396bcbf0a472211fe625420489cd0892f9f9f0c4f5ff80e796bc20b",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "7.9.2",
+          "buildVersion": "7.9.2",
+          "date": "2026-12-15T07:36:39Z",
+          "localizedDescription": "**[Android APK](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-7.9.2.apk)** \u00b7 **[Windows x64](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-desktop-7.9.2-windows-x86_64-setup.exe)** \u00b7 **[Linux & Bazzite Flatpak](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-desktop-7.9.2-x86_64.flatpak)** \u00b7 **[macOS Universal](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-desktop-7.9.2-macos-universal.dmg)**\n\nOn Bazzite or SteamOS, [add the signed Flatpak repository](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar.flatpakref) to get future releases through your software center.\n\nNightjar 7.9.2 fixes green video on Linux and Steam Deck and restores the local mouse cursor on Android. You can now turn off the Home wallpaper and keep separate audio settings for Remote Monitor.\n\n## What's new\n\n- **Home artwork** lets you hide the wallpaper while keeping game covers and artwork on game pages. Desktop Home shows an intact poster when wide artwork is missing.\n- **Remote Monitor** has its own stream settings on Android. Long-press its tile to silence the tablet while keeping audio on the PC. You can also set local audio mute and Vulkan rendering by profile, PC or game.\n- **Separate sound for each display.** On [Rubylight 7.9.2](https://github.com/RamazanKara/Rubylight/releases/tag/v7.9.2), choose **Display app (stereo)** as the audio source for each device. Each stre",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-ios-7.9.2-arm64.ipa",
+          "size": 18878064,
+          "sha256": "3c65d031f0fb36c30a65964815fe9c1c90315af6a6acc817fd0046da9f8df4ad",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "7.9.1",
+          "buildVersion": "7.9.1",
+          "date": "2026-12-14T23:18:48Z",
+          "localizedDescription": "**[Android APK](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-7.9.1.apk)** \u00b7 **[Windows x64](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-desktop-7.9.1-windows-x86_64-setup.exe)** \u00b7 **[Linux & Bazzite Flatpak](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-desktop-7.9.1-x86_64.flatpak)** \u00b7 **[macOS Universal](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-desktop-7.9.1-macos-universal.dmg)**\n\nOn Bazzite or SteamOS, [add the signed Flatpak repository](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar.flatpakref) to get future releases through your software center.\n\n**The biggest bug-fix and optimization pass across every Nightjar platform.** Nightjar 7.9.1 sweeps Desktop (Windows, Linux, macOS, and iOS), Android, LG webOS, the Steam Deck Decky plugin, and the shared streaming engine\u2014landing over 240 fixes that eliminate UI freezes, decoder stalls, JNI storms, idle wakeups, memory leaks, and loss-recovery blind spots from end to end.\n\n## Highlights\n\n- **Android hot-path overhaul.** Broke a startup deadlock between Vulkan rendering and custom GPU driver selection, eliminated per-packet mouse `InputDevice` Binder IPCs on the UI thread, stopped offline/LAN-only update checks from leaking OS threads, kept direct AAudio active when a USB DualSense or microphone is connected, cut per-frame JNI and lock churn across video pacing and controller input, a",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-ios-7.9.1-arm64.ipa",
+          "size": 18846420,
+          "sha256": "587468d3d8172d08fb64960ee010a2d1b8a07f4771ef9bea457aac7984da8850",
+          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
