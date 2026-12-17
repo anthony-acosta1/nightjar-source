@@ -13,6 +13,16 @@
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
       "versions": [
         {
+          "version": "7.9.6",
+          "buildVersion": "7.9.6",
+          "date": "2026-12-17T14:46:24Z",
+          "localizedDescription": "Nightjar 7.9.6 is a bugfix release that cleans up tinted/clipped whites and midtones across Desktop and Android 10-bit streams, strengthens Wi-Fi stutter resilience and Stream Doctor diagnosis, and fixes post-loss video recovery ordering.\n\n## What's new\n\n- **Keep Wi-Fi awake (opt-in):** New setting under **Streaming \u2192 Connection** and live Stream Doctor toggle that asks compatible hosts to send tiny gap-only keep-awake packets on Wi-Fi so aggressive radio power saving does not batch frames into stutters.\n- **Better periodic Wi-Fi stutter detection:** Stream Doctor now keeps a 35-minute repeating-stall history (up from 20 minutes) so 7\u201310 minute background scan rhythms can be diagnosed, and surfaces a Windows hint when a Wi-Fi driver refuses media streaming mode.\n\n## Fixes\n\n### Desktop\n- **Clean 10-bit SDR whites and midtones:** Fixed desktop FSR1/SGSR1 upscaling and Windows scRGB midtones/whites on 10-bit SDR streams by explicitly tagging sRGB/linear target colorspaces and clamping SDR superwhites before linearization.\n- **Accurate HDR & VUI color metadata:** Bypassed the Windows D3D11 Video Processor on full-range PQ HDR (preventing highlight clipping), removed unconditional driver noise-reduction/edge-enhancement filters, and ensured native decoders, FFmpeg fallback, mapped HLG frames, and MetalFX honor bitstream VUI color range/matrix coefficients (falling back cleanly to negotiated settings when unspecified).\n- **Windows Wi-Fi media streaming mode:** Automatically re-arms",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.6/nightjar-ios-7.9.6-arm64.ipa",
+          "size": 19182443,
+          "sha256": "c02e4627cae6c8a5e826993140395500e52861a1cefe11c82a3d023f6d0269f1",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "7.9.5",
           "buildVersion": "7.9.5",
           "date": "2026-12-17T02:58:39Z",
@@ -50,16 +60,6 @@
           "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-ios-7.9.2-arm64.ipa",
           "size": 18878064,
           "sha256": "3c65d031f0fb36c30a65964815fe9c1c90315af6a6acc817fd0046da9f8df4ad",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "7.9.1",
-          "buildVersion": "7.9.1",
-          "date": "2026-12-14T23:18:48Z",
-          "localizedDescription": "**[Android APK](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-7.9.1.apk)** \u00b7 **[Windows x64](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-desktop-7.9.1-windows-x86_64-setup.exe)** \u00b7 **[Linux & Bazzite Flatpak](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-desktop-7.9.1-x86_64.flatpak)** \u00b7 **[macOS Universal](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-desktop-7.9.1-macos-universal.dmg)**\n\nOn Bazzite or SteamOS, [add the signed Flatpak repository](https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar.flatpakref) to get future releases through your software center.\n\n**The biggest bug-fix and optimization pass across every Nightjar platform.** Nightjar 7.9.1 sweeps Desktop (Windows, Linux, macOS, and iOS), Android, LG webOS, the Steam Deck Decky plugin, and the shared streaming engine\u2014landing over 240 fixes that eliminate UI freezes, decoder stalls, JNI storms, idle wakeups, memory leaks, and loss-recovery blind spots from end to end.\n\n## Highlights\n\n- **Android hot-path overhaul.** Broke a startup deadlock between Vulkan rendering and custom GPU driver selection, eliminated per-packet mouse `InputDevice` Binder IPCs on the UI thread, stopped offline/LAN-only update checks from leaking OS threads, kept direct AAudio active when a USB DualSense or microphone is connected, cut per-frame JNI and lock churn across video pacing and controller input, a",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.1/nightjar-ios-7.9.1-arm64.ipa",
-          "size": 18846420,
-          "sha256": "587468d3d8172d08fb64960ee010a2d1b8a07f4771ef9bea457aac7984da8850",
           "minOSVersion": "16.0"
         }
       ],
