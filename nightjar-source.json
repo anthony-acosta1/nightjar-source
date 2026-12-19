@@ -13,6 +13,16 @@
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
       "versions": [
         {
+          "version": "7.9.7",
+          "buildVersion": "7.9.7",
+          "date": "2026-12-19T10:02:36Z",
+          "localizedDescription": "Nightjar 7.9.7 ships the native **Metal PyroWave** decoder on Apple silicon Macs, fixes the SDL audio output-switch deadlock, resolves per-game HDR overrides from the Android Home tab, cuts fixed-refresh Linux `--kms` latency, adds a touch-friendly desktop Power/Exit button, and ships Steam Controller (2026) Linux hidraw rules alongside [Rubylight 7.9.7](https://github.com/RamazanKara/Rubylight/releases/tag/v7.9.7).\n\n**Huge thanks to our 7.9.7 contributors:**\n- **Karan Misra** (@kidoman, [Rubylight#301](https://github.com/RamazanKara/Rubylight/pull/301), [Rubylight#314](https://github.com/RamazanKara/Rubylight/pull/314)) for the native Metal PyroWave decoder on Apple silicon Macs!\n- **Jason Tsorlinis** (@jtsorlinis, [Rubylight#312](https://github.com/RamazanKara/Rubylight/pull/312)) for fixing the SDL audio output-switch deadlock!\n- **Ben Clarke** (@bclarke123, [Rubylight#317](https://github.com/RamazanKara/Rubylight/pull/317)) for fixing Play and Quit game for another device's running game!\n- **Mayank Vijay Kumar** (@mayankvijay123, [Rubylight#313](https://github.com/RamazanKara/Rubylight/pull/313)) for fixing 10-bit SDR desktop washout on Windows SDR and Optimus displays!\n\n## What's new\n\n- **Native Metal PyroWave decoder on Apple silicon Macs ([Rubylight#301](https://github.com/RamazanKara/Rubylight/pull/301), [Rubylight#314](https://github.com/RamazanKara/Rubylight/pull/314)).** The standard Mac download now ships the native Metal PyroWave decoder for Apple silicon instead",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.7/nightjar-ios-7.9.7-arm64.ipa",
+          "size": 19188764,
+          "sha256": "51ad9f78a1e89859b174fe6ca7e8d9e813e5a326a263ad49e36ef06210aba546",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "7.9.6",
           "buildVersion": "7.9.6",
           "date": "2026-12-17T14:46:24Z",
@@ -50,16 +60,6 @@
           "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.3/nightjar-ios-7.9.3-arm64.ipa",
           "size": 18879766,
           "sha256": "fa5fa5f0a396bcbf0a472211fe625420489cd0892f9f9f0c4f5ff80e796bc20b",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "7.9.2",
-          "buildVersion": "7.9.2",
-          "date": "2026-12-15T07:36:39Z",
-          "localizedDescription": "**[Android APK](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-7.9.2.apk)** \u00b7 **[Windows x64](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-desktop-7.9.2-windows-x86_64-setup.exe)** \u00b7 **[Linux & Bazzite Flatpak](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-desktop-7.9.2-x86_64.flatpak)** \u00b7 **[macOS Universal](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-desktop-7.9.2-macos-universal.dmg)**\n\nOn Bazzite or SteamOS, [add the signed Flatpak repository](https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar.flatpakref) to get future releases through your software center.\n\nNightjar 7.9.2 fixes green video on Linux and Steam Deck and restores the local mouse cursor on Android. You can now turn off the Home wallpaper and keep separate audio settings for Remote Monitor.\n\n## What's new\n\n- **Home artwork** lets you hide the wallpaper while keeping game covers and artwork on game pages. Desktop Home shows an intact poster when wide artwork is missing.\n- **Remote Monitor** has its own stream settings on Android. Long-press its tile to silence the tablet while keeping audio on the PC. You can also set local audio mute and Vulkan rendering by profile, PC or game.\n- **Separate sound for each display.** On [Rubylight 7.9.2](https://github.com/RamazanKara/Rubylight/releases/tag/v7.9.2), choose **Display app (stereo)** as the audio source for each device. Each stre",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.2/nightjar-ios-7.9.2-arm64.ipa",
-          "size": 18878064,
-          "sha256": "3c65d031f0fb36c30a65964815fe9c1c90315af6a6acc817fd0046da9f8df4ad",
           "minOSVersion": "16.0"
         }
       ],
