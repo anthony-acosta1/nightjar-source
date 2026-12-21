@@ -13,6 +13,16 @@
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
       "versions": [
         {
+          "version": "8.0.1",
+          "buildVersion": "8.0.1",
+          "date": "2026-12-21T18:51:35Z",
+          "localizedDescription": "**Nightjar 8.0.1 delivers a major upgrade for MediaTek Android TVs, fixes Desktop 5.1/7.1 surround sound downmixing, adds a unified lowest-latency release method selector with Follow PC frame timing, unlocks 256-button virtual controller presets with History & Undo, adds Apple Silicon macOS Game Mode and wakeup fixes, polishes Desktop overlays & Steam Deck controls, and includes a webOS 4.4 legacy testing build in CI!**\n\n### What's new\n\n- **MediaTek Android TV decoder defaults, direct full-range SDR & unified lowest-latency release method (Android):** MediaTek TV decoders now configure cleanly with Android low-latency mode and real-time priority out of the box, wait past MediaTek's initial pre-VUI output format so full-range SDR streams stay on direct output when supported, and add **MediaTek decoder tuning** (Auto, Boost, Off), a unified **Lowest-latency release method** selector (**Standard**, **Follow PC frame timing**, **Fast V-Sync**, **Immediate**) with inline eligibility notes, and **Retry decoder low-latency keys** under **Settings \u2192 Advanced \u2192 Compatibility**.\n- **256 custom on-screen buttons & safer preset editing (Android, #400, #401, #402):** Touch layouts now unlock up to 256 custom buttons and support direct preset overwrite, 5-version History restore, and Undo right after deleting a preset.\n- **Individual Nintendo Joy-Con (L/R) vertical mode (Desktop, [Rubylight#325](https://github.com/RamazanKara/Rubylight/issues/325)):** Single Joy-Cons now stream in upright ",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.0.1/nightjar-ios-8.0.1-arm64.ipa",
+          "size": 21389851,
+          "sha256": "3c421205e22d324eb6d8c7938b489c33ea3a52042d01c25532b2a43e89faf4db",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "8.0.0",
           "buildVersion": "8.0.0",
           "date": "2026-12-20T23:23:36Z",
@@ -50,16 +60,6 @@
           "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.5/nightjar-ios-7.9.5-arm64.ipa",
           "size": 19149874,
           "sha256": "061ecfcdef3f99b99abcb5326986c641b7b2e441eb22461092ec9b4e7c1c3663",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "7.9.4",
-          "buildVersion": "7.9.4",
-          "date": "2026-12-16T07:29:54Z",
-          "localizedDescription": "**Another big end-to-end latency and smoothness leap across Android, Linux, Windows, and Apple\u2014paired with Rubylight 7.9.4 on the host.** Nightjar 7.9.4 slashes glass-to-glass latency with stale-frame skipping and opt-in Vulkan front-buffer rendering on Android, fixes Android 16+ ARR fixed-refresh pacing, promotes Vulkan to the Linux desktop default with native Vulkan Video AV1 and a 250 Hz controller mouse, tracks live Apple ProMotion refresh rates, trims Windows/Apple per-frame decode overhead, and ships per-display 3D LUT (`.cube`) color calibration across Android and Desktop.\n\n## What's new\n\n- **Android Lowest latency & opt-in Vulkan front buffer.** Lowest latency now skips stale decoded pictures before handoff on both direct MediaCodec and Vulkan paths, prepares SDR swapchains during startup, and parks unneeded display callbacks when drawing on arrival. On supported devices, the optional **Vulkan front buffer** skips the presentation queue for MediaCodec and PyroWave for the lowest possible glass-to-glass latency (may tear).\n- **Android 16+ ARR fixed-refresh pacing.** Adaptive-refresh (ARR) displays on Android 16+ now run host phase lock and Fractional V-Sync when VRR is off and Nightjar pins a fixed refresh mode, while keeping adaptive timing when VRR is on.\n- **Linux desktop Vulkan default, native Vulkan Video AV1 & restored VRR tearing control.** Auto renderer on Linux desktop now defaults to **Vulkan** when verified Vulkan video/import support is available, sampling ",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.4/nightjar-ios-7.9.4-arm64.ipa",
-          "size": 18999658,
-          "sha256": "263d395ba35587901c311738d004bf46918fb1f6e1f82d93fc516fe2b23f5edd",
           "minOSVersion": "16.0"
         }
       ],
