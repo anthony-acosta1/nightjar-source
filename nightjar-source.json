@@ -13,6 +13,16 @@
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
       "versions": [
         {
+          "version": "8.1.0",
+          "buildVersion": "8.1.0",
+          "date": "2026-12-23T03:59:50Z",
+          "localizedDescription": "**Nightjar 8.1 has a new look and a red icon on every device, with your last game right on Home. Your controls stay steadier on a poor connection, and away from home it finds your PC sooner.** Coming from Moonlight, you no longer have to pair your PCs again.\n\nUpdate your PC too: what is marked with **PC** needs [Rubylight 8.1](https://github.com/RamazanKara/Rubylight/releases/tag/v8.1.0). There, your game also keeps its display when the connection drops.\n\n### What's new\n\n- **A new look:** Home opens with the game you played last, its art fills the screen, and one button resumes or starts it. Every game has its own page. While a stream starts, you see how far it is, and if it can't start, why and what helps. It works the same with touch, a controller and a remote, in dark, light, OLED black and high contrast.\n- **A clearer Control Center:** Eight sections, Quick, Picture, Audio, Clips, PC, Controller, Guests and Power, with large tiles for what one press does. It also says what is wrong with a stream and what you can do.\n- **Steadier controls on a poor connection (PC):** A lost packet no longer holds up a button press or freezes the sticks until it was sent again. The next one, a few milliseconds later, brings what is missing, for mouse and keyboard too. After a short network dropout, presses also reach the game sooner.\n- **Keep pressing, it still reconnects:** Buttons you press as the connection drops no longer cancel reconnecting. On our Retroid handheld, after 10 and after ",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.0/nightjar-ios-8.1.0-arm64.ipa",
+          "size": 23202754,
+          "sha256": "f1cd9365d43b7b4e8b4a157fdd29c68b0f6cf7a680cb9d43ad443aa2b5086bd4",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "8.0.1",
           "buildVersion": "8.0.1",
           "date": "2026-12-21T18:51:35Z",
@@ -51,16 +61,6 @@
           "size": 19182443,
           "sha256": "c02e4627cae6c8a5e826993140395500e52861a1cefe11c82a3d023f6d0269f1",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "7.9.5",
-          "buildVersion": "7.9.5",
-          "date": "2026-12-17T02:58:39Z",
-          "localizedDescription": "Frame pacing and network recovery fixes, iPhone Duo support, and Display phase lock moved next to V-Sync.",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.5/nightjar-ios-7.9.5-arm64.ipa",
-          "size": 19149874,
-          "sha256": "061ecfcdef3f99b99abcb5326986c641b7b2e441eb22461092ec9b4e7c1c3663",
-          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
@@ -68,7 +68,8 @@
         "privacy": {
           "NSCameraUsageDescription": "Scan QR pairing and guest invite codes from your Rubylight host.",
           "NSLocalNetworkUsageDescription": "Discover and stream from the gaming PCs you pair with Nightjar.",
-          "NSMicrophoneUsageDescription": "Send microphone audio to your paired PC when you enable microphone forwarding."
+          "NSMicrophoneUsageDescription": "Send microphone audio to your paired PC when you enable microphone forwarding.",
+          "NSPhotoLibraryAddUsageDescription": "Save clips you share from Nightjar to your photo library."
         }
       }
     }
