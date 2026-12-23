@@ -13,6 +13,16 @@
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
       "versions": [
         {
+          "version": "8.1.1",
+          "buildVersion": "8.1.1",
+          "date": "2026-12-23T18:38:57Z",
+          "localizedDescription": "**On Windows, Mac and Linux, Work no longer stays black. You can choose the picture of every game yourself, and on Android, 120 fps runs more evenly on a 120 Hz screen.** For smooth windows and working dialogs in Work, update your PC to [Rubylight 8.1.1](https://github.com/RamazanKara/Rubylight/releases/tag/v8.1.1) too.\n\n### What's new\n\n- **Choose a game's picture:** **Choose picture** in a game's options gives it another cover on this device, **Desktop** too: one from SteamGridDB with your own free key, one of your own pictures (not on a TV), or Nightjar's tile. **Automatic** brings the usual one back.\n- **Choose picture on Windows, Mac, Linux, iPhone and iPad, too:** It is in a game's options there as well, with the same choices.\n- **Switch on generated frames while you play:** With Lossless Scaling on your Rubylight PC, turn on **Generate frames** in the Control Center's **Picture** section and pick a **Game frame rate**, such as 60 for a game locked to 60 fps. The PC remembers both for each game. Generated frames add delay, so leave them off where a fast reaction counts. This needs Rubylight 8.1.1 and **Host control** for your device in its console.\n- **Split screen with two PCs:** Two games from two different PCs share one screen, side by side or one above the other, each with its own controllers and sound. Start it with **Split screen** beside the PC selector on Home, or add the second PC from the Control Center. It works on Windows, Mac and Linux, and on most phones an",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.1/nightjar-ios-8.1.1-arm64.ipa",
+          "size": 23597071,
+          "sha256": "46140dbabda59a2eab1a24780d7417ed7c6d2ee58cd09f26c4d863e2daf61914",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "8.1.0",
           "buildVersion": "8.1.0",
           "date": "2026-12-23T03:59:50Z",
@@ -50,16 +60,6 @@
           "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.7/nightjar-ios-7.9.7-arm64.ipa",
           "size": 19188764,
           "sha256": "51ad9f78a1e89859b174fe6ca7e8d9e813e5a326a263ad49e36ef06210aba546",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "7.9.6",
-          "buildVersion": "7.9.6",
-          "date": "2026-12-17T14:46:24Z",
-          "localizedDescription": "Nightjar 7.9.6 is a bugfix release that cleans up tinted/clipped whites and midtones across Desktop and Android 10-bit streams, strengthens Wi-Fi stutter resilience and Stream Doctor diagnosis, and fixes post-loss video recovery ordering.\n\n## What's new\n\n- **Keep Wi-Fi awake (opt-in):** New setting under **Streaming \u2192 Connection** and live Stream Doctor toggle that asks compatible hosts to send tiny gap-only keep-awake packets on Wi-Fi so aggressive radio power saving does not batch frames into stutters.\n- **Better periodic Wi-Fi stutter detection:** Stream Doctor now keeps a 35-minute repeating-stall history (up from 20 minutes) so 7\u201310 minute background scan rhythms can be diagnosed, and surfaces a Windows hint when a Wi-Fi driver refuses media streaming mode.\n\n## Fixes\n\n### Desktop\n- **Clean 10-bit SDR whites and midtones:** Fixed desktop FSR1/SGSR1 upscaling and Windows scRGB midtones/whites on 10-bit SDR streams by explicitly tagging sRGB/linear target colorspaces and clamping SDR superwhites before linearization.\n- **Accurate HDR & VUI color metadata:** Bypassed the Windows D3D11 Video Processor on full-range PQ HDR (preventing highlight clipping), removed unconditional driver noise-reduction/edge-enhancement filters, and ensured native decoders, FFmpeg fallback, mapped HLG frames, and MetalFX honor bitstream VUI color range/matrix coefficients (falling back cleanly to negotiated settings when unspecified).\n- **Windows Wi-Fi media streaming mode:** Automatically re-arms",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v7.9.6/nightjar-ios-7.9.6-arm64.ipa",
-          "size": 19182443,
-          "sha256": "c02e4627cae6c8a5e826993140395500e52861a1cefe11c82a3d023f6d0269f1",
           "minOSVersion": "16.0"
         }
       ],
