@@ -13,6 +13,16 @@
       "iconURL": "https://raw.githubusercontent.com/RamazanKara/nightjar/v7.9.5/protocol/desktop/packaging/icons/ios/1024.png",
       "versions": [
         {
+          "version": "8.1.5",
+          "buildVersion": "8.1.5",
+          "date": "2026-12-26T09:01:10Z",
+          "localizedDescription": "**Nightjar can now fill the gaps between pictures right on your device, so a 60 fps stream can look smoother on a 120 Hz screen.** Linux gets quicker, more even playback on variable refresh rate screens, and Android\u2019s menus finally make a sound.\n\n### Thank you!\n\n- **@luchoarielramirez** reported that [H.264 was missing on older Radeon cards and Remote Input couldn\u2019t connect](https://github.com/RamazanKara/Rubylight/issues/383).\n- With **Native decoders** on Windows, streams can start sooner and avoid a [green flash at startup](https://github.com/RamazanKara/Rubylight/pull/372). Thanks to **Don** (@donny110, [Rubylight #376](https://github.com/RamazanKara/Rubylight/pull/376)). Welcome, and thank you for your first two contributions!\n- **@ZeroFox5866** [asked for game search in split screen](https://github.com/RamazanKara/nightjar/issues/465). Thanks to **karsyboy** (@karsyboy, [Rubylight #369](https://github.com/RamazanKara/Rubylight/pull/369)).\n- You can now aim without mouse acceleration on a Mac. Thanks to **Lenny** (@lennybakkalian, [Rubylight #371](https://github.com/RamazanKara/Rubylight/pull/371)).\n- **@BalHaise** tried a second device to help us find the [missing Android sounds](https://github.com/RamazanKara/nightjar/issues/468). **@Nicodark284** sent the [error that kept older LG TVs from starting](https://github.com/RamazanKara/nightjar/issues/466).\n- **@Crazycat7546** measured [growing delay on Fire TV](https://github.com/RamazanKara/nightjar/issues/450). Recording",
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-ios-8.1.5-arm64.ipa",
+          "size": 24071839,
+          "sha256": "f813d09d2e2f705fadb7f09eb0c364c62a71e55ccbb440346cfe7303748285d0",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "8.1.3",
           "buildVersion": "8.1.3",
           "date": "2026-12-25T09:11:44Z",
@@ -50,16 +60,6 @@
           "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.0/nightjar-ios-8.1.0-arm64.ipa",
           "size": 23202754,
           "sha256": "f1cd9365d43b7b4e8b4a157fdd29c68b0f6cf7a680cb9d43ad443aa2b5086bd4",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "8.0.1",
-          "buildVersion": "8.0.1",
-          "date": "2026-12-21T18:51:35Z",
-          "localizedDescription": "**Nightjar 8.0.1 delivers a major upgrade for MediaTek Android TVs, fixes Desktop 5.1/7.1 surround sound downmixing, adds a unified lowest-latency release method selector with Follow PC frame timing, unlocks 256-button virtual controller presets with History & Undo, adds Apple Silicon macOS Game Mode and wakeup fixes, polishes Desktop overlays & Steam Deck controls, and includes a webOS 4.4 legacy testing build in CI!**\n\n### What's new\n\n- **MediaTek Android TV decoder defaults, direct full-range SDR & unified lowest-latency release method (Android):** MediaTek TV decoders now configure cleanly with Android low-latency mode and real-time priority out of the box, wait past MediaTek's initial pre-VUI output format so full-range SDR streams stay on direct output when supported, and add **MediaTek decoder tuning** (Auto, Boost, Off), a unified **Lowest-latency release method** selector (**Standard**, **Follow PC frame timing**, **Fast V-Sync**, **Immediate**) with inline eligibility notes, and **Retry decoder low-latency keys** under **Settings \u2192 Advanced \u2192 Compatibility**.\n- **256 custom on-screen buttons & safer preset editing (Android, #400, #401, #402):** Touch layouts now unlock up to 256 custom buttons and support direct preset overwrite, 5-version History restore, and Undo right after deleting a preset.\n- **Individual Nintendo Joy-Con (L/R) vertical mode (Desktop, [Rubylight#325](https://github.com/RamazanKara/Rubylight/issues/325)):** Single Joy-Cons now stream in upright ",
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.0.1/nightjar-ios-8.0.1-arm64.ipa",
-          "size": 21389851,
-          "sha256": "3c421205e22d324eb6d8c7938b489c33ea3a52042d01c25532b2a43e89faf4db",
           "minOSVersion": "16.0"
         }
       ],
